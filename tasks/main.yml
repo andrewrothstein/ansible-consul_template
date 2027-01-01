@@ -7,3 +7,4 @@
       - name: '{{ consul_template_app.name | default("consul-template") }}'
         ver: '{{ consul_template_app.ver | default(consul_template_ver) }}'
         meta: '{{ consul_template_app.meta | default("") }}'
+        checksums: '{{ consul_template_app.checksums | default(consul_template_checksums) }}'

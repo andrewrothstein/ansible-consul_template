@@ -1,6 +1,8 @@
 ---
 - name: Testing andrewrothstein.consul_template
   hosts: all
+  vars:
+    hashi_require_pinned_checksums: true
   roles:
     - role: '{{ playbook_dir }}'
   tasks:
