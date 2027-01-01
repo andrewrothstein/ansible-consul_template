@@ -1,6 +1,6 @@
 andrewrothstein.consul-template
 ===========================
-![Build Status](https://github.com/andrewrothstein/ansible-consul-template/actions/workflows/build.yml/badge.svg)
+![Build Status](https://github.com/andrewrothstein/ansible-consul_template/actions/workflows/build.yml/badge.svg)
 
 Installs [consul-template](https://github.com/hashicorp/consul-template)
 
